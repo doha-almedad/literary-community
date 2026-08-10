@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المجتمع الأدبي</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #1f1f1f;
+            color: #f5eee5;
+        }
+
+        header {
+            background: #f5e4d0;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 26px;
+            font-weight: bold;
+            color: #5f3925;
+        }
+
+        nav {
+            display: flex;
+            gap: 30px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #5f3925;
+            font-size: 17px;
+        }
+
+        .hero {
+            min-height: 600px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .hero-content {
+            max-width: 800px;
+        }
+
+        .hero h1 {
+            font-size: 56px;
+            margin-bottom: 25px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            line-height: 1.8;
+            color: #c9b9aa;
+            margin-bottom: 35px;
+        }
+
+        .button {
+            display: inline-block;
+            background: #8a593b;
+            color: white;
+            padding: 15px 30px;
+            border-radius: 30px;
+            text-decoration: none;
+        }
+
+        @media (max-width: 700px) {
+            header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav {
+                gap: 12px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .hero h1 {
+                font-size: 38px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">المجتمع الأدبي</div>
+
+    <nav>
+        <a href="#">الرئيسية</a>
+        <a href="#">الفعاليات والأنشطة</a>
+        <a href="#">المراجعات</a>
+        <a href="#">المقالات</a>
+        <a href="#">الإحصائيات</a>
+        <a href="#">الصفحة الشخصية</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+
+        <h1>مساحة تجمع الكُتّاب والقرّاء</h1>
+
+        <p>
+            مجتمع أدبي لصناعة مساحة للإبداع،
+            ومشاركة الشغف بالقراءة والكتابة،
+            والتفاعل مع محبي الأدب.
+        </p>
+
+        <a href="#" class="button">استكشف المجتمع</a>
+
+    </div>
+</section>
+
+</body>
+</html>
